@@ -1,0 +1,25 @@
+{
+  "name": "外送小幫手 1.0",
+  "short_name": "外送小幫手",
+  "description": "外送員路線規劃與店家筆記工具",
+  "start_url": "./delivery-helper.html",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#f97316",
+  "orientation": "portrait",
+  "lang": "zh-TW",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
